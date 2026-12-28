@@ -1,4 +1,4 @@
-const CACHE='impulse-0.7.0';
+const CACHE='impulse-0.7.1';
 const FILES=['./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(CACHE);
